@@ -1,0 +1,17 @@
+format = 4
+id = "github.com/Sunshine-Client/Sunshine-Client-Android-Mod"
+version = "1.0.0"
+
+[info]
+name = "Sunshine Client"
+description = "Utility, HUD, player, and visual modules for Minecraft Bedrock on Android."
+tags = ["utility", "hud", "visual"]
+logo = "https://raw.githubusercontent.com/Sunshine-Client/Sunshine-Client-Android/main/app/src/main/res/mipmap-hdpi/ic_launcher.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/Sunshine-Client.mcmod"]
