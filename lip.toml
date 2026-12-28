@@ -1,6 +1,6 @@
 format = 4
 id = "github.com/Sunshine-Client/Sunshine-Client-Android-Mod"
-version = "1.0.0"
+version = "1.1.0"
 
 [info]
 name = "Sunshine Client"
@@ -14,4 +14,4 @@ platform = "android-arm64"
 
 [[variants."".assets]]
 type = "mcmod"
-urls = ["https://{{id}}/releases/download/v{{version}}/Sunshine-Client.mcmod"]
+urls = ["https://{{id}}/releases/download/v{{version}}/SunshineClient.mcmod"]

@@ -1,5 +1,5 @@
 #include "core/Runtime.hpp"
-#include "mod/BedrockSodium.h"
+#include "sodium/mod/BedrockSodium.h"
 #include <pl/Mod.hpp>
 
 class SunshineClientMod {
