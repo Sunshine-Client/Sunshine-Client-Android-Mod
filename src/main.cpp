@@ -1,5 +1,6 @@
 #include "core/Runtime.hpp"
 #include "sodium/mod/BedrockSodium.h"
+#include "sodium/mod/LeviBoostMod.h"
 #include <pl/Mod.hpp>
 
 class SunshineClientMod {
