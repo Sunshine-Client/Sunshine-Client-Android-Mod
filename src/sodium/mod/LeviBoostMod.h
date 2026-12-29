@@ -5,7 +5,7 @@
 #include <optional>
 #include <thread>
 
-#include "mod/Config.h"
+#include "Sodium/mod/Config.h"
 
 #include <pl/Mod.hpp>
 #include <pl/memory/Hook.hpp>

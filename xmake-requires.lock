@@ -3,6 +3,14 @@
         version = "1.0"
     },
     ["android|arm64-v8a"] = {
+        ["boost_pfr 2.2.0#f56260b5"] = {
+            repo = {
+                branch = "master",
+                commit = "270d63ccb4780c46c017f8c825a903a535b5b35f",
+                url = "https://github.com/xmake-io/xmake-repo.git"
+            },
+            version = "2.2.0"
+        },
         ["cmake#f56260b5"] = {
             repo = {
                 branch = "master",
@@ -11,29 +19,37 @@
             },
             version = "4.3.4"
         },
-        ["entt#f56260b5"] = {
+        ["entt v3.16.0#f56260b5"] = {
             repo = {
                 branch = "master",
-                commit = "d3c2d28d747b3325e2b0df9f0ee6b92a379c72dd",
-                url = "https://gitlab.com/tboox/xmake-repo.git"
+                commit = "270d63ccb4780c46c017f8c825a903a535b5b35f",
+                url = "https://github.com/xmake-io/xmake-repo.git"
             },
             version = "v3.16.0"
         },
-        ["fmt#f56260b5"] = {
+        ["fmt 12.2.0#f56260b5"] = {
             repo = {
                 branch = "master",
-                commit = "d3c2d28d747b3325e2b0df9f0ee6b92a379c72dd",
-                url = "https://gitlab.com/tboox/xmake-repo.git"
+                commit = "270d63ccb4780c46c017f8c825a903a535b5b35f",
+                url = "https://github.com/xmake-io/xmake-repo.git"
             },
             version = "12.2.0"
         },
-        ["glm#f56260b5"] = {
+        ["glm 1.0.3#f56260b5"] = {
             repo = {
                 branch = "master",
-                commit = "d3c2d28d747b3325e2b0df9f0ee6b92a379c72dd",
-                url = "https://gitlab.com/tboox/xmake-repo.git"
+                commit = "270d63ccb4780c46c017f8c825a903a535b5b35f",
+                url = "https://github.com/xmake-io/xmake-repo.git"
             },
             version = "1.0.3"
+        },
+        ["magic_enum v0.10.0#f56260b5"] = {
+            repo = {
+                branch = "master",
+                commit = "270d63ccb4780c46c017f8c825a903a535b5b35f",
+                url = "https://github.com/xmake-io/xmake-repo.git"
+            },
+            version = "v0.10.0"
         },
         ["ninja#f56260b5"] = {
             repo = {
@@ -46,8 +62,8 @@
         ["nlohmann_json v3.11.3#f56260b5"] = {
             repo = {
                 branch = "master",
-                commit = "d3c2d28d747b3325e2b0df9f0ee6b92a379c72dd",
-                url = "https://gitlab.com/tboox/xmake-repo.git"
+                commit = "270d63ccb4780c46c017f8c825a903a535b5b35f",
+                url = "https://github.com/xmake-io/xmake-repo.git"
             },
             version = "v3.11.3"
         },
