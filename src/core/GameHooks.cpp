@@ -130,7 +130,7 @@ AttackKind attackKindFor(void* gameMode) {
 std::string versionDetour(void* self) {
     std::string version = versionOriginal ? versionOriginal(self) : std::string{};
     if (gameVersion.empty()) gameVersion = version;
-    return std::string("\xC2\xA7" "g") + std::string(sunshineclient::Name) + " r" + std::string(sunshineclient::Version) + " " + "\xC2\xA7" "fby " + "\xC2\xA7" "e" + std::string(sunshineclient::Author) + " " + "\xC2\xA7" "f- " + "\xC2\xA7" "r" + version;
+    return std::string("\xC2\xA7" "g") + std::string(sunshineclient::Name) + std::string(sunshineclient::Version) + " " + "\xC2\xA7" "fby " + "\xC2\xA7" "e" + std::string(sunshineclient::Author) + " " + "\xC2\xA7" "f- " + "\xC2\xA7" "r" + version;
 }
 
 void tickDetour(void* actor) {
